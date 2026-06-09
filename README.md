@@ -12,9 +12,10 @@ The centrepiece of the package. A multi-block prompt timeline built entirely wit
 
 **Features:**
 - Any number of prompt blocks, each with its own prompt text, duration (seconds), seed, and two independent LoRA stacks (high-noise / low-noise)
-- Per-block enable/disable toggle
+- Per-block enable/disable/invert toggle
 - Live stats bar showing enabled block count and total duration in seconds
 - Bulk controls: enable all, disable all, randomise all seeds
+- Button to activate VHS animated video generation preview (requires ComfyUI-VideoHelperSuite to be installed)
 - Preset system: save and load named preset collections to `.json` files in `ComfyUI/user/default/` via the ComfyUI userdata API. Collections are managed (rename, delete) from the Load & Manage Presets panel without leaving ComfyUI
 - Outputs a `WAN22_PIPELINE` object consumed by the splitter or loop nodes
 
